@@ -2,7 +2,7 @@
 
 Photobox online untuk pasangan yang berjauhan. Dua orang di kota berbeda bisa berfoto dalam satu strip, dengan hitung mundur yang sama dan hasil yang langsung jadi di kedua HP.
 
-**Coba langsung:** https://adinrizkii.github.io/ourmemories/
+**Coba langsung:** https://adinrizkii.github.io/our.memories/
 
 ---
 
